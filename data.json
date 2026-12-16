@@ -4,7 +4,7 @@
   "html_head": "<meta name=\"google-site-verification\" content=\"fB7WbdkuthF_5gVd6XabcsjKZL4yAvSCyb07OwqCTVY\" />\n<link rel=\"canonical\" href=\"https://www.charnwoodtavern.co.uk/restaurant/9-history/7-charnwood-club\">\n<link rel=\"alternate\" href=\"https://www.charnwoodtavern.co.uk/restaurant/9-history/7-charnwood-club\" hreflang=\"en-GB\">\n<link rel=\"alternate\" href=\"https://www.charnwoodtavern.co.uk/restaurant/9-history/7-charnwood-club\" hreflang=\"en\">\n<link rel=\"alternate\" href=\"https://www.charnwoodtavern.co.uk/restaurant/9-history/7-charnwood-club\" hreflang=\"x-default\">",
   "template": "review",
   "language_code": "en",
-  "allow_indexing": true,
+  "allow_indexing": false,
   "redirect_404s_to_homepage": true,
   "use_www_version": true,
   "breadcrumbs": false,
@@ -52,6 +52,7 @@
   "faq_schema": null,
   "seo_description": "Compare non GamStop casinos in 2026. Explore offshore casino licensing, payment methods, withdrawal conditions, game selection and potential risks for UK players.",
   "redirect_site": null,
+  "class_salt": null,
   "hero_title": "Non GamStop Casinos UK – Casinos Not on GamStop in 2026",
   "hero_subtitle": null,
   "hero_badge": null,
@@ -172,8 +173,8 @@
   ],
   "FAQ": null,
   "url": "www.charnwoodtavern.co.uk",
-  "_generated_at": "2026-12-10T11:47:16.414Z",
+  "_generated_at": "2026-12-16T11:13:44.069Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-10T11:47:20.911Z",
-  "_deploy_trigger": "wfxn31i"
+  "_last_deploy": "2026-12-16T11:13:44.948Z",
+  "_deploy_trigger": "4mh5i"
 }
